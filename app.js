@@ -298,24 +298,25 @@ RJ.drawCert = async (cv,c,cert)=>{
   try{ await document.fonts.ready; }catch(e){}
   const x=cv.getContext("2d"), W=cv.width=2000, H=cv.height=1414;
   x.fillStyle="#FBFAF6"; x.fillRect(0,0,W,H);
-  const g=x.createLinearGradient(0,0,W,0); g.addColorStop(0,"#0B1120"); g.addColorStop(1,"#13244A");
-  x.fillStyle=g; x.fillRect(0,0,W,150); x.fillStyle="#5B8CFF"; x.fillRect(0,150,W,8);
-  x.strokeStyle="#1D3D8F"; x.lineWidth=4; x.strokeRect(60,200,W-120,H-260);
-  x.strokeStyle="#C9A227"; x.lineWidth=2; x.strokeRect(80,220,W-160,H-300);
+  x.strokeStyle="#1D3D8F"; x.lineWidth=9; x.strokeRect(60,60,W-120,H-120);
+  x.strokeStyle="#C9A227"; x.lineWidth=6; x.strokeRect(84,84,W-168,H-168);
+  // watermark: the large, faint rootjavs mark behind the text
+  x.save(); x.globalAlpha=.055; x.translate(W/2-230,430); x.scale(7.7,7.7); x.fillStyle="#2F64F0"; x.beginPath(); if(x.roundRect) x.roundRect(0,0,60,60,16); else x.rect(0,0,60,60); x.fill(); x.globalAlpha=1; x.strokeStyle="#FBFAF6"; x.lineWidth=5; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(17,20); x.lineTo(27,30); x.lineTo(17,40); x.moveTo(31,40); x.lineTo(44,40); x.stroke(); x.restore();
+  const fit=(txt,size,font,max)=>{ do{ x.font=font(size); size-=2; }while(x.measureText(txt).width>max&&size>24); };
   // logo
-  x.save(); x.translate(110,45); const lg=x.createLinearGradient(0,0,60,60); lg.addColorStop(0,"#5B8CFF"); lg.addColorStop(1,"#38C6E8"); x.fillStyle=lg; x.beginPath(); if(x.roundRect) x.roundRect(0,0,60,60,16); else x.rect(0,0,60,60); x.fill();
+  x.font="800 56px Sora, sans-serif"; const bw=x.measureText("rootjavs").width, bx=W/2-(bw+92)/2; x.save(); x.translate(bx,140); x.scale(1.2,1.2); const lg=x.createLinearGradient(0,0,60,60); lg.addColorStop(0,"#5B8CFF"); lg.addColorStop(1,"#38C6E8"); x.fillStyle=lg; x.beginPath(); if(x.roundRect) x.roundRect(0,0,60,60,16); else x.rect(0,0,60,60); x.fill();
   x.strokeStyle="#fff"; x.lineWidth=5; x.lineCap="round"; x.lineJoin="round"; x.beginPath(); x.moveTo(17,20); x.lineTo(27,30); x.lineTo(17,40); x.stroke(); x.beginPath(); x.moveTo(31,40); x.lineTo(44,40); x.stroke(); x.restore();
-  x.fillStyle="#fff"; x.font="800 44px Sora, sans-serif"; x.textBaseline="middle"; x.fillText("rootjavs",190,77);
-  x.textAlign="right"; x.font="600 22px 'JetBrains Mono', monospace"; x.fillStyle="#9FB6E8"; x.fillText("LEARN · PRACTISE · TEST · CERTIFY",W-110,77);
+  x.fillStyle="#0B1120"; x.font="800 56px Sora, sans-serif"; x.textBaseline="middle"; x.fillText("rootjavs",bx+92,177);
+  x.textAlign="center"; x.font="600 20px 'JetBrains Mono', monospace"; x.fillStyle="#6A7390"; x.fillText("LEARN · PRACTISE · TEST · CERTIFY",W/2,252);
   x.textAlign="center"; x.textBaseline="alphabetic";
   x.fillStyle="#6A7390"; x.font="700 30px 'JetBrains Mono', monospace"; x.fillText("C E R T I F I C A T E   O F   C O M P L E T I O N",W/2,360);
   x.fillStyle="#141B2E"; x.font="400 34px Figtree, sans-serif"; x.fillText("This is to certify that",W/2,470);
-  x.fillStyle="#1D3D8F"; x.font="italic 700 110px Georgia, 'Times New Roman', serif"; x.fillText(cert.name||"Your Name",W/2,610);
+  x.fillStyle="#1D3D8F"; fit(cert.name||"Your Name",110,s=>`italic 700 ${s}px Georgia, 'Times New Roman', serif`,1500); x.fillText(cert.name||"Your Name",W/2,610);
   x.strokeStyle="#C9A227"; x.lineWidth=3; x.beginPath(); x.moveTo(W/2-520,650); x.lineTo(W/2+520,650); x.stroke();
   x.fillStyle="#141B2E"; x.font="400 34px Figtree, sans-serif"; x.fillText("has successfully completed the course",W/2,730);
-  x.font="800 66px Sora, sans-serif"; x.fillText(c.title,W/2,830);
+  fit(c.title,66,s=>`800 ${s}px Sora, sans-serif`,1600); x.fillText(c.title,W/2,830);
   x.fillStyle="#4A5470"; x.font="400 30px Figtree, sans-serif";
-  x.fillText(`${c.lessons.length} lessons · hands-on lab · final theory exam · practical exam · ${c.hours} hours`,W/2,900);
+  x.fillText(`${c.lessons.length?c.lessons.length+" lessons · ":""}hands-on lab · final theory exam · practical exam · ${c.hours} hours`,W/2,900);
   // footer blocks
   x.textAlign="left"; x.fillStyle="#141B2E"; x.font="700 30px Figtree, sans-serif"; x.fillText(RJ.fmtDate(cert.date),200,1150);
   x.strokeStyle="#141B2E"; x.lineWidth=2; x.beginPath(); x.moveTo(200,1170); x.lineTo(620,1170); x.stroke();
@@ -328,7 +329,7 @@ RJ.drawCert = async (cv,c,cert)=>{
   x.strokeStyle="#FBFAF6"; x.lineWidth=3; x.beginPath(); x.arc(0,0,84,0,Math.PI*2); x.stroke();
   x.fillStyle="#3A2A00"; x.textAlign="center"; x.font="800 26px Sora, sans-serif"; x.fillText("VERIFIED",0,-6); x.font="700 18px 'JetBrains Mono', monospace"; x.fillText(c.code+" · rootjavs",0,24); x.restore();
   x.textAlign="center"; x.fillStyle="#4A5470"; x.font="600 24px 'JetBrains Mono', monospace";
-  x.fillText(`Certificate ID: ${cert.id||"—"}   ·   Verify at rootjavs.in/verify`,W/2,H-90);
+  x.fillText(`Certificate ID: ${cert.id||"—"}   ·   Verify at rootjavs.in/verify`,W/2,H-108);
 };
 RJ.certPDF = (cv,c)=>{ const {jsPDF}=window.jspdf; const d=new jsPDF({orientation:"landscape",unit:"mm",format:"a4"}); d.addImage(cv.toDataURL("image/jpeg",0.93),"JPEG",0,0,297,210); d.save(`rootjavs-certificate-${c.id}.pdf`); };
 

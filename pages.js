@@ -363,7 +363,7 @@ PAGES.home=()=>{
    <div class="grid g4">${window.RJ_CHEATS.slice(0,4).map(cs=>`<div class="card"><span class="icon">${I(cs.icon)}</span><h3 style="font-size:17px;margin:14px 0 6px">${esc(cs.title)}</h3><p class="muted small">${esc(cs.desc)}</p><button class="btn sm" data-cheat="${cs.id}">${I("download")} PDF</button></div>`).join("")}</div></section>
 
   <section class="sec">${P("./verify --certificate")}<div class="grid g2" style="align-items:center;gap:40px">
-   <div class="cert-mini"><small>CERTIFICATE OF COMPLETION</small><h4>Cyber Security Fundamentals</h4><span class="small" style="color:#6A7390">awarded to</span><div class="nm">Riya Shah</div><small style="margin-top:8px">ID RJ-CS-261108-3F2A9</small><div class="seal">VERIFIED</div></div>
+   <canvas class="cert-canvas" id="homeCert" role="img" aria-label="Sample rootjavs certificate"></canvas>
    <div><span class="eyebrow">Certificates</span><h2 style="font-size:clamp(26px,3.4vw,38px);margin:10px 0 14px">Proof that you can do the work</h2><p class="muted">Certificates are issued only after you pass every lesson quiz, the final theory exam and the practical exam. Each one carries a unique ID that anyone can check on our verification page.</p>
     <div class="row" style="margin-top:20px"><a class="btn pri" href="courses.html">Earn your first certificate</a><a class="btn" href="verify.html">${I("shield")} Verify a certificate</a></div></div></div></section>
 
@@ -382,6 +382,7 @@ PAGES.home=()=>{
   $("#nhm").onclick=()=>{ shown+=9; drawC(); }; drawC();
   $$("[data-cheat]").forEach(b=>b.onclick=()=>RJ.cheatPDF(window.RJ_CHEATS.find(x=>x.id===b.dataset.cheat)));
   RJ.homeDemos(); homeGames();
+  const hc=$("#homeCert"), hcc=RJ.course("cyber-security-fundamentals")||C[0]; if(hc&&hcc) RJ.drawCert(hc,hcc,{name:"Riya Shah",date:Date.now(),id:"SAMPLE"}).then(()=>{ const im=new Image(); im.className="cert-canvas"; im.id="homeCert"; im.alt="Sample rootjavs certificate"; im.src=hc.toDataURL("image/png"); hc.replaceWith(im); });
 };
 
 /* ================= CHALLENGES (CTF + games) ================= */
@@ -480,7 +481,7 @@ PAGES.course=()=>{
   if(!c.isNew) return;
   const xp=c.xp||RJ.XP, total=c.lessons.length*xp.lesson+xp.lab+xp.finalExam+xp.practicalExam;
   const extra=`<section class="sec" style="margin-top:56px"><h2 style="font-size:26px;margin-bottom:18px">XP for this course</h2><div class="grid g4">${[["book",c.lessons.length+" lessons",c.lessons.length*xp.lesson],["flask","Mission lab",xp.lab],["quiz","Final exam",xp.finalExam],["target","Practical exam",xp.practicalExam]].map(k=>`<div class="card kpi"><span class="icon">${I(k[0])}</span><b style="margin-top:12px" class="xpv">+${k[2]} XP</b><span>${k[1]}</span></div>`).join("")}</div><p class="small muted" style="margin-top:10px">Complete everything to earn <b class="xpv">${total} XP</b> toward your rank.</p></section>
-   ${c.prerequisites&&c.prerequisites.length?`<section class="sec" style="margin-top:40px"><h2 style="font-size:22px;margin-bottom:12px">Before you start</h2><ul class="learn-list card">${c.prerequisites.map(x=>`<li>${I("check")}<span>${esc(x)}</span></li>`).join("")}</ul></section>`:""}
+   ${c.prerequisites&&c.prerequisites.length?`<section class="sec" style="margin-top:40px"><h2 style="font-size:22px;margin-bottom:12px">Before you start</h2><ul class="learn-list card">${c.prerequisites.map(x=>{ const pe=RJ.entry&&RJ.entry(x); return `<li>${I("check")}<span>${pe?`<a href="course.html?c=${pe.siteId}">${esc(pe.title)}</a>`:esc(x)}</span></li>`; }).join("")}</ul></section>`:""}
    <section class="sec" style="margin-top:56px"><h2 style="font-size:26px;margin-bottom:18px">Revision kit</h2><div class="ltabs" role="tablist" id="rk">${[["cs","list","Cheat sheet"],["gl","book","Glossary"],["iv","user","Interview"]].map((t,i)=>`<button role="tab" class="${i?'':'on'}" aria-selected="${!i}" data-k="${t[0]}">${I(t[1])} ${t[2]}</button>`).join("")}</div><div id="rkp" class="fade"></div></section>`;
   $("#app").insertAdjacentHTML("beforeend",extra);
   const pane=k=>{ const P=$("#rkp");

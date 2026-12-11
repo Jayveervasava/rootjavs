@@ -1,0 +1,64 @@
+/* Rooty (the mascot), 3D scene panels and card motion for every page */
+.rooty{display:block;overflow:visible}
+.rooty *{transform-box:fill-box;transform-origin:center}
+.rt-eye,.rt-lid,.rt-z,.rt-arm,.rt-mouth,.rt-open{transition:opacity .2s}
+.rt-pupil{transition:transform .12s ease-out}
+.rt-hand{opacity:0;transition:transform .38s cubic-bezier(.3,1.5,.5,1),opacity .1s}
+.rt-body{animation:rt-breathe 3.4s ease-in-out infinite}
+.rt-eyes{animation:rt-blink 5s infinite}
+.rt-lid,.rt-z,.rt-open{opacity:0}
+/* asleep */
+.rooty[data-mood=sleep] .rt-eye{opacity:0}.rooty[data-mood=sleep] .rt-lid{opacity:1}
+.rooty[data-mood=sleep] .rt-z{opacity:1;animation:rt-z 2.4s ease-in-out infinite}
+.rooty[data-mood=sleep] .rt-eyes{animation:none}
+/* hands over the eyes */
+.rooty[data-mood=cover] .rt-arm,.rooty[data-mood=peek] .rt-arm{opacity:0}
+.rooty[data-mood=cover] .rt-hand,.rooty[data-mood=peek] .rt-hand{opacity:1}
+.rooty[data-mood=cover] .rt-hl,.rooty[data-mood=peek] .rt-hl{transform:translate(105px,-73px)}
+.rooty[data-mood=cover] .rt-hr{transform:translate(-105px,-73px)}
+.rooty[data-mood=peek] .rt-hr{transform:translate(-94px,-18px)}
+.rooty[data-mood=cover] .rt-eyes,.rooty[data-mood=peek] .rt-eyes{animation:none}
+.rooty[data-mood=cover] .rt-eye{opacity:0}
+/* happy and wrong */
+.rooty[data-mood=happy] .rt-mouth{opacity:0}.rooty[data-mood=happy] .rt-open{opacity:1}
+.rooty.no{animation:rt-no .5s}
+@keyframes rt-breathe{50%{transform:translateY(-6px)}}
+@keyframes rt-blink{0%,95%,100%{transform:scaleY(1)}97.5%{transform:scaleY(.08)}}
+@keyframes rt-z{0%{transform:translate(0,14px) scale(.7);opacity:0}40%{opacity:1}100%{transform:translate(22px,-34px) scale(1.1);opacity:0}}
+@keyframes rt-no{20%,60%{transform:translateX(-11px) rotate(-5deg)}40%,80%{transform:translateX(11px) rotate(5deg)}}
+
+/* login */
+.auth{padding-top:118px}
+.auth>.card{position:relative;padding-top:56px!important}
+.rt-login{position:absolute;left:50%;top:-128px;width:172px;margin-left:-86px;pointer-events:none}
+.rt-say{min-height:24px;margin:2px 0 8px;text-align:center;font-weight:600;color:var(--accent)}
+.rt-pw{position:relative;display:block}.rt-pw input{width:100%;padding-right:74px!important}
+.rt-pw button{position:absolute;right:6px;top:50%;transform:translateY(-50%);min-height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--accent);font-weight:600;font-size:14px;cursor:pointer}
+
+/* Rooty in the corner */
+.rt-float{position:fixed;left:18px;bottom:16px;z-index:40;width:74px;padding:0;border:0;background:none;cursor:pointer;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.rt-tip{position:fixed;left:104px;bottom:34px;z-index:40;max-width:240px;padding:11px 15px;border-radius:14px;background:#E9EEFA;color:#0E1630;font-size:15px;line-height:1.45;box-shadow:0 14px 34px -12px rgba(0,0,0,.6);opacity:0;visibility:hidden;transform:translateX(-8px);transition:.22s}
+.rt-tip.on{opacity:1;visibility:visible;transform:none}
+
+/* 3D panel */
+.rj3{position:relative;height:310px;border-radius:22px;overflow:hidden;background:radial-gradient(75% 75% at 50% 42%,color-mix(in srgb,var(--c) 26%,#0B1120),#0A101D 76%);color:#E9EEFA}
+.rj3 canvas{width:100%;height:100%;display:block;cursor:pointer;touch-action:pan-y}
+.rj3 button{position:absolute;right:12px;top:12px;min-height:38px;padding:0 14px;border-radius:10px;border:1px solid rgba(255,255,255,.22);background:rgba(7,11,20,.72);color:#fff;font-weight:600;font-size:14px;cursor:pointer}
+.rj3 button:hover{background:rgba(7,11,20,.95)}
+.rj3s{position:absolute;left:0;right:0;bottom:0;padding:26px 18px 14px;font-weight:600;font-size:15px;background:linear-gradient(transparent,rgba(7,11,20,.92));pointer-events:none}
+.rj3s:empty{display:none}
+.rj3-sec{margin-top:40px}.rj3-sec h2{font-size:26px;margin-bottom:14px}.rj3-sec .rj3{height:400px}
+@media(min-width:981px){.page-head.has3{position:relative;min-height:310px;padding-right:50%;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}.page-head.has3>.rj3{position:absolute;right:0;top:0;bottom:0;width:46%;height:auto}.page-head.has3 h1{font-size:clamp(30px,3.6vw,46px)}}
+@media(max-width:980px){.page-head.has3>.rj3{margin-top:22px;height:280px}.rj3-sec .rj3{height:320px}}
+
+/* cards */
+.rt-tilt{transition:transform .14s ease-out,box-shadow .2s,border-color .2s!important;will-change:transform}
+.rt-in{animation:rt-in .5s cubic-bezier(.2,.8,.2,1)}
+@keyframes rt-in{from{opacity:0;transform:translateY(26px) scale(.97)}}
+@media(max-width:600px){.rt-float{width:58px}.rt-tip{left:84px;max-width:200px}}
+@media(prefers-reduced-motion:reduce){.rooty *,.rooty,.rt-in{animation:none!important;transition:none!important}}
+@media print{.rt-float,.rt-tip,.rj3,.rj3-sec{display:none!important}}
+
+/* lesson diagrams */
+.rj3-fig{margin:26px 0}.rj3-fig figcaption{font-family:var(--display);font-weight:700;font-size:20px;margin-bottom:12px}.rj3-fig .rj3{height:340px}.rj3-fig .rj3s{padding:34px 18px 16px;font-size:16px}.rj3-fig details{margin-top:10px;color:var(--muted);font-size:15px}.rj3-fig summary{cursor:pointer}
+@media(max-width:600px){.rj3-fig .rj3{height:320px}}
