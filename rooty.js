@@ -41,10 +41,12 @@ function login() {
 
 /* ---------- 3D panels on the other pages ---------- */
 const HEAD = { courses: 5, labs: 0, challenges: 0, tools: 0, roadmaps: 4, interview: 4, dashboard: 4, mock: 1, cheats: 3, typing: 3, glossary: 5, about: 5 };
+const REAL = { labs: "linux-fundamentals", challenges: "ctf-for-beginners", tools: "nmap-burp-suite-metasploit", roadmaps: "stairs", interview: "stairs", dashboard: "stairs", mock: "certification-prep-security-ceh-oscp", cheats: "keyboard-shortcuts", typing: "typing-mastery", glossary: "computer-fundamentals", about: "cyber-security-fundamentals" };
+const inTrack = () => { let f = "All"; try { f = decodeURIComponent(location.hash.slice(1)) || "All"; } catch (e) {} const ids = (RJ.CATALOG || []).filter(e => f === "All" || e.track === f).sort((a, b) => (b.ready ? 1 : 0) - (a.ready ? 1 : 0)).map(e => e.id); return f === "Career" ? ["resume-linkedin", ...ids.filter(x => x !== "resume-linkedin")] : ids; };
 const TRACK = { "Cyber Security": 0, "AI": 1, "Cloud": 2, "Development": 3, "Career": 4, "Basics": 5, "Emerging Tech": 6 };
 function panels() {
   const R = window.RJ3D; if (!R) return;
-  if (page in HEAD) { const h = app.querySelector(".page-head"); if (h && !h.classList.contains("has3")) { h.classList.add("has3"); h.append(R.panel(HEAD[page])); } }
+  if (page in HEAD) { const h = app.querySelector(".page-head"); if (h && !h.classList.contains("has3")) { h.classList.add("has3"); let p = R.real && R.real(page === "courses" ? inTrack() : [REAL[page]]); if (p && page === "courses") { const sync = () => setTimeout(() => p.setList(inTrack()), 60); document.addEventListener("click", sync); addEventListener("hashchange", sync); } h.append(p || R.panel(HEAD[page])); } }
   if (page !== "course" && page !== "lesson") return;
   const id = String(RJ.qp("c") || "").replace(/-new$/, ""), D = (window.RJ_DIAGRAMS || {})[id], n = Number(RJ.qp("l") || 0);
   if (page === "lesson") app.querySelectorAll(".diagram-box").forEach((b, k) => { const spec = D && D[n] && D[n][k]; if (spec && R.diagram) { if (!b.dataset.done) { b.dataset.done = 1; b.style.display = "none"; b.after(R.diagram(spec)); } } });
@@ -52,7 +54,7 @@ function panels() {
   const s = document.createElement("section"), own = id === "upi-payment-fraud"; s.className = "rj3-sec";
   if (page === "lesson") { if (!own || n) return; const h = app.querySelector("h1"); if (!h) return; s.innerHTML = `<h2>${R.title(7)}</h2>`; s.append(R.panel(7)); s.style.marginTop = "20px"; h.after(s); return; }
   const c = RJ.course && RJ.course(RJ.qp("c")), tr = c && TRACK[RJ.trackOf ? RJ.trackOf(c) : c.track], h = [...app.querySelectorAll("h2")].find(x => /what you will learn/i.test(x.textContent)); if (!h) return;
-  if (own) { s.innerHTML = `<h2>${R.title(7)}</h2>`; s.append(R.panel(7)); } else if (D && R.diagram) s.append(R.diagram(D[0][0])); else if (tr != null) { s.innerHTML = `<h2>${R.title(tr)}</h2>`; s.append(R.panel(tr)); } else return;
+  const rp = R.real && R.real([id]); if (rp) s.append(rp); else if (own) { s.innerHTML = `<h2>${R.title(7)}</h2>`; s.append(R.panel(7)); } else if (D && R.diagram) s.append(R.diagram(D[0][0])); else if (tr != null) { s.innerHTML = `<h2>${R.title(tr)}</h2>`; s.append(R.panel(tr)); } else return;
   s.style.marginBottom = "40px"; (h.closest("section") || h).before(s);
 }
 /* ---------- card motion ---------- */

@@ -62,3 +62,9 @@
 /* lesson diagrams */
 .rj3-fig{margin:26px 0}.rj3-fig figcaption{font-family:var(--display);font-weight:700;font-size:20px;margin-bottom:12px}.rj3-fig .rj3{height:340px}.rj3-fig .rj3s{padding:34px 18px 16px;font-size:16px}.rj3-fig details{margin-top:10px;color:var(--muted);font-size:15px}.rj3-fig summary{cursor:pointer}
 @media(max-width:600px){.rj3-fig .rj3{height:320px}}
+
+/* Rooty sits above the terminal button, away from the text */
+.rt-float{left:auto;right:20px;bottom:104px;width:62px}
+.rt-tip{left:auto;right:96px;bottom:120px;transform:translateX(8px)}
+.rj3.real{cursor:pointer}
+@media(max-width:600px){.rt-float{width:50px;right:16px}.rt-tip{left:auto;right:78px}}

@@ -139,10 +139,10 @@ function run(cv, out, btn, i) {
 function worlds() { const root = document.querySelector("#worlds"); if (!root || root.children.length) return;
 if (root) {
 root.innerHTML = WORLDS.slice(0, 7).map((w, i) => `<article class="world" style="--c:rgb(${w.c})"><div class="wt"><h3>${w.h}</h3><p>${w.p}</p><button class="btn wb">${w.b}</button><a class="wl" href="courses.html"><b>${w.n}</b> <span></span></a></div><div class="wv"><canvas role="img" aria-label="${w.n}: ${w.h}"></canvas><div class="ws" role="status"></div></div></article>`).join("");
-[...root.children].forEach((el, i) => run(el.querySelector("canvas"), el.querySelector(".ws"), el.querySelector(".wb"), i));
+[...root.children].forEach((el, i) => { const p = i === 4 && RJ3D.real && RJ3D.real(["stairs"]); if (p) { p.style.height = "100%"; p.style.minHeight = "340px"; el.querySelector(".wv").replaceChildren(p); el.querySelector(".wb").onclick = () => p.children[1].click(); } else run(el.querySelector("canvas"), el.querySelector(".ws"), el.querySelector(".wb"), i); });
 }
 if (root) fetch("content/catalog.json").then(r => r.json()).then(j => [...root.children].forEach((el, i) => { const a = j.courses.filter(x => x.category === WORLDS[i].n), o = a.filter(x => x.status === "ready"), l = el.querySelector(".wl"); l.querySelector("span").textContent = o.length ? "Start with " + o[0].title : "Courses coming soon"; if (o.length) l.href = "course.html?c=" + o[0].id; }));
 }
-worlds();
+setTimeout(worlds);
 window.RJ3D = { worlds, title: i => WORLDS[i].h, panel(i) { const w = typeof i === "object" ? i : WORLDS[i], d = document.createElement("div"); d.className = "rj3"; d.style.setProperty("--c", `rgb(${w.c})`); d.innerHTML = `<canvas role="img" aria-label="${w.n}: ${w.h}"></canvas><button type="button">${w.b}</button><div class="rj3s" role="status"></div>`; run(d.children[0], d.children[2], d.children[1], i); return d; } };
 })();
