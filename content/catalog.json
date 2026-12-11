@@ -2198,6 +2198,790 @@
     "Understand famous algorithms such as Grover's at a high level",
     "Know what quantum computing can and cannot do today"
    ]
+  },
+  {
+   "no": 144,
+   "id": "phishing-social-engineering",
+   "title": "Phishing & Social Engineering",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Spot and stop phishing, vishing and social engineering by understanding how scammers think.",
+   "learn": [
+    "Recognise phishing emails, SMS, calls and fake websites",
+    "Understand the psychology and mindset scammers use",
+    "Check links, senders and attachments safely",
+    "Run a simple awareness session for family or a team"
+   ]
+  },
+  {
+   "no": 145,
+   "id": "api-security",
+   "title": "API Security",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Find and fix the most common weaknesses in REST and GraphQL APIs.",
+   "learn": [
+    "Explain the OWASP API Security Top 10",
+    "Test authentication, authorisation and rate limits",
+    "Use Postman and Burp Suite to test APIs",
+    "Write secure API design checklists"
+   ]
+  },
+  {
+   "no": 146,
+   "id": "privilege-escalation-linux-windows",
+   "title": "Privilege Escalation (Linux & Windows)",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 10,
+   "short": "Move from a normal user to admin or root in labs, and learn how to defend against it.",
+   "learn": [
+    "Enumerate a Linux or Windows machine after access",
+    "Abuse SUID, sudo, services and weak permissions in labs",
+    "Use LinPEAS and WinPEAS responsibly",
+    "Harden systems against privilege escalation"
+   ]
+  },
+  {
+   "no": 147,
+   "id": "windows-event-logs",
+   "title": "Windows Event Logs",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Read Windows logs like an analyst and find attacks in them.",
+   "learn": [
+    "Understand Security, System and Sysmon logs",
+    "Know the key Event IDs (4624, 4625, 4688, 7045 and more)",
+    "Filter logs with Event Viewer and PowerShell",
+    "Spot brute force, new services and suspicious logons"
+   ]
+  },
+  {
+   "no": 148,
+   "id": "siem-detection-engineering",
+   "title": "SIEM Detection Engineering",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 12,
+   "short": "Write, test and tune detection rules that catch real attacks.",
+   "learn": [
+    "Write Sigma rules and convert them for a SIEM",
+    "Map detections to MITRE ATT&CK",
+    "Test rules with attack simulations",
+    "Reduce false positives with tuning"
+   ]
+  },
+  {
+   "no": 149,
+   "id": "kql-for-security-analysts",
+   "title": "KQL for Security Analysts",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 6,
+   "short": "Query security data in Microsoft Sentinel and Defender with KQL.",
+   "learn": [
+    "Write KQL queries with where, summarize and join",
+    "Hunt for sign-in and process anomalies",
+    "Build simple dashboards and alerts",
+    "Use KQL in incident investigations"
+   ]
+  },
+  {
+   "no": 150,
+   "id": "exploit-development-basics",
+   "title": "Exploit Development Basics",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 14,
+   "short": "Understand how memory bugs become exploits, in safe lab settings.",
+   "learn": [
+    "Explain stack and heap memory",
+    "Reproduce a simple buffer overflow in a lab",
+    "Use a debugger to follow a crash",
+    "Understand modern protections like DEP and ASLR"
+   ]
+  },
+  {
+   "no": 151,
+   "id": "mitre-att-ck",
+   "title": "MITRE ATT&CK",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Use the ATT&CK framework to describe, detect and report attacker behaviour.",
+   "learn": [
+    "Read tactics, techniques and sub-techniques",
+    "Map an incident to ATT&CK",
+    "Use ATT&CK Navigator for coverage maps",
+    "Link ATT&CK to detections and reports"
+   ]
+  },
+  {
+   "no": 152,
+   "id": "devsecops",
+   "title": "DevSecOps",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 10,
+   "short": "Build security into the software pipeline from code to cloud.",
+   "learn": [
+    "Add SAST, DAST and dependency scanning to CI/CD",
+    "Scan containers and infrastructure-as-code",
+    "Manage secrets safely",
+    "Create a secure pipeline with GitHub Actions"
+   ]
+  },
+  {
+   "no": 153,
+   "id": "container-kubernetes-security",
+   "title": "Container & Kubernetes Security",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 10,
+   "short": "Secure Docker images, containers and Kubernetes clusters.",
+   "learn": [
+    "Build minimal, scanned container images",
+    "Apply Kubernetes RBAC and network policies",
+    "Detect risky pod settings",
+    "Use CIS benchmarks for clusters"
+   ]
+  },
+  {
+   "no": 154,
+   "id": "ot-ics-security",
+   "title": "OT / ICS Security",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 8,
+   "short": "Learn how factories, power and water systems work and how to protect them.",
+   "learn": [
+    "Understand PLCs, SCADA and the Purdue model",
+    "Know common ICS protocols like Modbus",
+    "Study real ICS attack case studies",
+    "Apply basic OT network segmentation"
+   ]
+  },
+  {
+   "no": 155,
+   "id": "purple-teaming",
+   "title": "Purple Teaming",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 8,
+   "short": "Run red and blue together to test and improve detections.",
+   "learn": [
+    "Plan a purple team exercise",
+    "Simulate techniques with Atomic Red Team",
+    "Measure detection gaps",
+    "Write an improvement report"
+   ]
+  },
+  {
+   "no": 156,
+   "id": "home-lab-setup",
+   "title": "Home Lab Setup",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Build your own safe cyber lab on a laptop for practice.",
+   "learn": [
+    "Install VirtualBox or VMware and Kali Linux",
+    "Set up vulnerable machines and a Windows VM",
+    "Create isolated lab networks",
+    "Add a free SIEM to your lab"
+   ]
+  },
+  {
+   "no": 157,
+   "id": "ctf-for-beginners",
+   "title": "CTF for Beginners",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Start playing Capture The Flag competitions with confidence.",
+   "learn": [
+    "Understand CTF types: jeopardy and attack-defence",
+    "Solve web, crypto, forensics and OSINT basics",
+    "Use picoCTF and CTFtime",
+    "Write clear CTF writeups"
+   ]
+  },
+  {
+   "no": 158,
+   "id": "wireshark-packet-analysis",
+   "title": "Wireshark & Packet Analysis",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Capture and read network traffic to find problems and attacks.",
+   "learn": [
+    "Capture packets and use display filters",
+    "Follow TCP, HTTP and DNS streams",
+    "Spot scans, ARP spoofing and data exfiltration",
+    "Export evidence from PCAP files"
+   ]
+  },
+  {
+   "no": 159,
+   "id": "nmap-burp-suite-metasploit",
+   "title": "Nmap, Burp Suite & Metasploit",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Learn the three core tools of every penetration tester.",
+   "learn": [
+    "Scan networks and services with Nmap",
+    "Intercept and modify web requests with Burp Suite",
+    "Use Metasploit modules in a lab",
+    "Report findings professionally"
+   ]
+  },
+  {
+   "no": 160,
+   "id": "memory-forensics",
+   "title": "Memory Forensics",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 8,
+   "short": "Investigate RAM dumps to find malware and attacker activity.",
+   "learn": [
+    "Acquire memory safely",
+    "Use Volatility 3 plugins",
+    "Find hidden processes, injections and network connections",
+    "Document findings as evidence"
+   ]
+  },
+  {
+   "no": 161,
+   "id": "mobile-forensics",
+   "title": "Mobile Forensics",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Extract and examine evidence from Android and iPhone devices.",
+   "learn": [
+    "Understand acquisition types: logical, file system, physical",
+    "Examine apps, chats, call logs and locations",
+    "Use open-source mobile forensic tools",
+    "Maintain chain of custody"
+   ]
+  },
+  {
+   "no": 162,
+   "id": "cloud-forensics",
+   "title": "Cloud Forensics",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 8,
+   "short": "Investigate incidents in AWS, Azure and Google Cloud.",
+   "learn": [
+    "Collect cloud logs like CloudTrail and Azure Activity",
+    "Snapshot and examine cloud disks",
+    "Trace compromised keys and roles",
+    "Write a cloud incident timeline"
+   ]
+  },
+  {
+   "no": 163,
+   "id": "email-phishing-analysis",
+   "title": "Email & Phishing Analysis",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Analyse suspicious emails like a SOC analyst.",
+   "learn": [
+    "Read email headers, SPF, DKIM and DMARC",
+    "Safely analyse links and attachments",
+    "Use sandboxes and reputation tools",
+    "Write a phishing triage report"
+   ]
+  },
+  {
+   "no": 164,
+   "id": "ransomware-response",
+   "title": "Ransomware Response",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 6,
+   "short": "Prepare for and respond to a ransomware attack step by step.",
+   "learn": [
+    "Understand how ransomware groups operate",
+    "Contain and isolate infected systems",
+    "Recover from backups safely",
+    "Report to CERT-In and handle communication"
+   ]
+  },
+  {
+   "no": 165,
+   "id": "ai-ml-for-intrusion-detection",
+   "title": "AI / ML for Intrusion Detection",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 10,
+   "short": "Build and evaluate machine learning models that detect network attacks.",
+   "learn": [
+    "Use datasets like NSL-KDD, UNSW-NB15 and CIC-IDS2017",
+    "Engineer flow features",
+    "Train and compare ML and deep learning models",
+    "Evaluate honestly: leakage, unseen attacks, false alarms"
+   ]
+  },
+  {
+   "no": 166,
+   "id": "cyber-crime-investigation",
+   "title": "Cyber Crime Investigation",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 10,
+   "short": "Learn how police and investigators handle cyber crime cases in India.",
+   "learn": [
+    "Understand types of cyber crime in India",
+    "Collect and preserve digital evidence",
+    "Trace IPs, emails, UPI and social media accounts",
+    "Prepare an investigation report"
+   ]
+  },
+  {
+   "no": 167,
+   "id": "bns-bsa-2023-for-cyber-crime",
+   "title": "BNS & BSA 2023 for Cyber Crime",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Know the new criminal laws that apply to cyber crime and digital evidence.",
+   "learn": [
+    "Key BNS 2023 sections for fraud, cheating and harassment",
+    "BSA 2023 rules for electronic evidence",
+    "How these work with the IT Act 2000",
+    "Read real case examples"
+   ]
+  },
+  {
+   "no": 168,
+   "id": "cyber-police-sop-fir",
+   "title": "Cyber Police SOP & FIR",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Understand how a cyber crime complaint becomes an FIR and an investigation.",
+   "learn": [
+    "Report on cybercrime.gov.in and helpline 1930",
+    "What a cyber police station does",
+    "Write a clear complaint with evidence",
+    "Follow up and track a case"
+   ]
+  },
+  {
+   "no": 169,
+   "id": "upi-payment-fraud",
+   "title": "UPI & Payment Fraud",
+   "category": "Cyber Security",
+   "status": "ready",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Protect yourself and others from UPI, card and banking frauds.",
+   "learn": [
+    "Common UPI, QR and KYC scams",
+    "Safe payment habits",
+    "What to do in the first hour after fraud",
+    "Report and freeze fraud transactions"
+   ]
+  },
+  {
+   "no": 170,
+   "id": "social-media-smartphone-security",
+   "title": "Social Media & Smartphone Security",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Secure your phone and social media accounts in simple steps.",
+   "learn": [
+    "Lock down Instagram, WhatsApp and Facebook privacy",
+    "Use 2FA and app permissions",
+    "Spot fake profiles and sextortion scams",
+    "Recover a hacked account"
+   ]
+  },
+  {
+   "no": 171,
+   "id": "digital-evidence-crime-scene-basics",
+   "title": "Digital Evidence & Crime Scene Basics",
+   "category": "Cyber Security",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Handle evidence correctly from the crime scene to the court.",
+   "learn": [
+    "Crime scene basics and documentation",
+    "Seize and package digital devices",
+    "Hashing and chain of custody",
+    "Basics of forensic science and criminology"
+   ]
+  },
+  {
+   "no": 172,
+   "id": "ai-for-cyber-security",
+   "title": "AI for Cyber Security",
+   "category": "AI",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Use AI and LLMs to speed up security work safely.",
+   "learn": [
+    "Use LLMs for log analysis and triage",
+    "Automate threat intel summaries",
+    "Understand limits and hallucination risks",
+    "Build a small AI security assistant"
+   ]
+  },
+  {
+   "no": 173,
+   "id": "deepfake-detection",
+   "title": "Deepfake Detection",
+   "category": "AI",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 6,
+   "short": "Understand deepfakes and how to detect fake images, audio and video.",
+   "learn": [
+    "How deepfakes are made",
+    "Visual and audio signs of manipulation",
+    "Use detection tools and models",
+    "Report and respond to deepfake misuse"
+   ]
+  },
+  {
+   "no": 174,
+   "id": "rag-fine-tuning",
+   "title": "RAG & Fine-tuning",
+   "category": "AI",
+   "status": "planned",
+   "level": "Advanced",
+   "hours": 10,
+   "short": "Make LLMs answer from your own data with RAG and fine-tuning.",
+   "learn": [
+    "Build embeddings and a vector database",
+    "Create a RAG pipeline",
+    "Fine-tune a small open model",
+    "Evaluate answers for accuracy"
+   ]
+  },
+  {
+   "no": 175,
+   "id": "responsible-ai-ethics",
+   "title": "Responsible AI & Ethics",
+   "category": "AI",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Build and use AI fairly, safely and transparently.",
+   "learn": [
+    "Bias and fairness in AI",
+    "Privacy and consent",
+    "Transparency and explainability",
+    "AI rules and policies in India and the world"
+   ]
+  },
+  {
+   "no": 176,
+   "id": "powershell",
+   "title": "PowerShell",
+   "category": "Development",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Automate Windows tasks and security checks with PowerShell.",
+   "learn": [
+    "Cmdlets, pipelines and objects",
+    "Write scripts and functions",
+    "Manage files, services and users",
+    "Use PowerShell for security checks"
+   ]
+  },
+  {
+   "no": 177,
+   "id": "ansible",
+   "title": "Ansible",
+   "category": "Cloud",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 6,
+   "short": "Automate server setup and configuration with Ansible.",
+   "learn": [
+    "Inventories and playbooks",
+    "Roles and variables",
+    "Configure Linux servers automatically",
+    "Use Ansible in a CI/CD pipeline"
+   ]
+  },
+  {
+   "no": 178,
+   "id": "monitoring-prometheus-grafana",
+   "title": "Monitoring (Prometheus & Grafana)",
+   "category": "Cloud",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 6,
+   "short": "Monitor servers and apps with metrics, dashboards and alerts.",
+   "learn": [
+    "Collect metrics with Prometheus",
+    "Build Grafana dashboards",
+    "Set alerts",
+    "Monitor containers and cloud apps"
+   ]
+  },
+  {
+   "no": 179,
+   "id": "hardware-networking-basics",
+   "title": "Hardware & Networking Basics",
+   "category": "Basics",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 6,
+   "short": "Assemble a PC, fix common laptop problems and set up a home network.",
+   "learn": [
+    "Parts of a PC and how to assemble one",
+    "Common laptop problems and fixes",
+    "Set up a router, Wi-Fi and LAN",
+    "Basic network cabling"
+   ]
+  },
+  {
+   "no": 180,
+   "id": "smartphone-basics",
+   "title": "Smartphone Basics",
+   "category": "Basics",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 3,
+   "short": "Use your smartphone fully and safely.",
+   "learn": [
+    "Settings, storage and battery care",
+    "Useful apps and backups",
+    "Privacy and security settings",
+    "Productivity tips"
+   ]
+  },
+  {
+   "no": 181,
+   "id": "money-digital-banking-basics",
+   "title": "Money & Digital Banking Basics",
+   "category": "Basics",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Handle bank accounts, UPI and daily money matters with confidence.",
+   "learn": [
+    "Bank accounts, debit cards and net banking",
+    "UPI and safe payments",
+    "Saving, budgeting and simple investing basics",
+    "Important documents and forms"
+   ]
+  },
+  {
+   "no": 182,
+   "id": "notion",
+   "title": "Notion",
+   "category": "Basics",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 3,
+   "short": "Organise notes, tasks and projects in Notion.",
+   "learn": [
+    "Pages, blocks and databases",
+    "Task and study trackers",
+    "Templates",
+    "Share and collaborate"
+   ]
+  },
+  {
+   "no": 183,
+   "id": "research-paper-writing",
+   "title": "Research Paper Writing",
+   "category": "Career",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Write, format and publish a research or review paper.",
+   "learn": [
+    "Find a research gap",
+    "Structure: abstract to conclusion",
+    "References, citations and plagiarism",
+    "Choose free journals and submit"
+   ]
+  },
+  {
+   "no": 184,
+   "id": "technical-writing",
+   "title": "Technical Writing",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Write clear documentation, reports and blog posts.",
+   "learn": [
+    "Write for your reader",
+    "README, reports and how-to guides",
+    "Diagrams and screenshots",
+    "Publish on Medium or Hashnode"
+   ]
+  },
+  {
+   "no": 185,
+   "id": "public-speaking",
+   "title": "Public Speaking",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Speak with confidence in presentations, interviews and meetings.",
+   "learn": [
+    "Plan a short talk",
+    "Handle nervousness",
+    "Use slides well",
+    "Answer questions"
+   ]
+  },
+  {
+   "no": 186,
+   "id": "personal-branding",
+   "title": "Personal Branding",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Build a strong online profile that brings opportunities.",
+   "learn": [
+    "LinkedIn, GitHub and portfolio basics",
+    "Post about what you learn",
+    "Build a network",
+    "Show proof of work"
+   ]
+  },
+  {
+   "no": 187,
+   "id": "content-creation",
+   "title": "Content Creation",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Create tech content for Instagram, YouTube and blogs.",
+   "learn": [
+    "Pick a niche and audience",
+    "Plan posts and reels",
+    "Edit with free tools",
+    "Grow and stay consistent"
+   ]
+  },
+  {
+   "no": 188,
+   "id": "govt-cyber-jobs-exam-prep",
+   "title": "Govt Cyber Jobs Exam Prep",
+   "category": "Career",
+   "status": "planned",
+   "level": "Intermediate",
+   "hours": 8,
+   "short": "Prepare for government cyber jobs: police, CERT-In, IB and more.",
+   "learn": [
+    "Know the main govt cyber jobs and exams",
+    "Syllabus: cyber, law, GK and reasoning",
+    "Previous paper practice",
+    "Physical test and interview tips"
+   ]
+  },
+  {
+   "no": 189,
+   "id": "accounting-gst-basics",
+   "title": "Accounting & GST Basics",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 5,
+   "short": "Understand basic accounting and GST for jobs and business.",
+   "learn": [
+    "Debit, credit and ledgers",
+    "Profit, loss and balance sheet",
+    "GST basics and invoices",
+    "Simple bookkeeping"
+   ]
+  },
+  {
+   "no": 190,
+   "id": "business-plan-basics",
+   "title": "Business Plan Basics",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Turn an idea into a simple, clear business plan.",
+   "learn": [
+    "Problem, customer and solution",
+    "Costs, pricing and revenue",
+    "Marketing basics",
+    "Pitch your plan"
+   ]
+  },
+  {
+   "no": 191,
+   "id": "course-creation",
+   "title": "Course Creation",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 4,
+   "short": "Design and teach your own online course.",
+   "learn": [
+    "Plan learning outcomes",
+    "Write notes and slides",
+    "Record simple video lessons",
+    "Create quizzes and tests"
+   ]
+  },
+  {
+   "no": 192,
+   "id": "cyber-career-roadmap",
+   "title": "Cyber Career Roadmap",
+   "category": "Career",
+   "status": "planned",
+   "level": "Beginner",
+   "hours": 3,
+   "short": "Choose your cyber security path and plan your first job.",
+   "learn": [
+    "Main cyber roles explained",
+    "Skills and certifications per role",
+    "Projects that get interviews",
+    "A 6-month action plan"
+   ]
   }
  ]
 }

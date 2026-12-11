@@ -1,0 +1,1394 @@
+{
+ "id": "upi-payment-fraud",
+ "title": "UPI & Payment Fraud",
+ "category": "Cyber Security",
+ "level": "Beginner",
+ "hours": 4,
+ "short": "Protect yourself and others from UPI, QR, card and banking frauds, and know what to do in the first hour.",
+ "prerequisites": [],
+ "learn": [
+  "Explain how a UPI payment moves and why a PIN only sends money",
+  "Recognise the 8 most common payment scams in India",
+  "Spot red flags in a call, SMS or message within seconds",
+  "Follow a first-hour plan: 1930, block, portal, bank",
+  "Report suspicious calls and messages on Chakshu",
+  "Name the main laws: IT Act 66C and 66D, BNS 318 and 319"
+ ],
+ "lessons": [
+  {
+   "title": "How UPI Really Works",
+   "minutes": 20,
+   "notes": [
+    {
+     "p": "Almost every UPI fraud works by making you do one thing: enter your **UPI PIN** when you should not. Once you understand where the PIN fits, many scams stop working on you."
+    },
+    {
+     "h": "What UPI is"
+    },
+    {
+     "p": "**UPI (Unified Payments Interface)** is run by **NPCI** (National Payments Corporation of India). It connects your bank account to an app on your phone. Each account gets a **UPI ID**, such as name@okbank, so people can pay you without knowing your account number."
+    },
+    {
+     "h": "How money moves"
+    },
+    {
+     "p": "There are two ways. You **push** money when you pay someone. Someone **pulls** money when you approve their payment request. In both cases the money leaves your account only after you enter your UPI PIN. Receiving money needs nothing from you: no PIN, no OTP, no approval."
+    },
+    {
+     "warn": "**Rule change:** since October 2025, NPCI does not allow person-to-person collect requests on UPI. Shops and apps can still send a merchant collect request at checkout. Fraudsters now use more **QR codes, payment links and AutoPay mandates** instead, so the golden rule is the same: **entering your PIN sends money**."
+    },
+    {
+     "diagram": "Five boxes joined by arrows: **You** → **Your bank** → **NPCI** → **Receiver's bank** → **Receiver**. Red note on the first arrow: money leaves only after you enter your PIN."
+    },
+    {
+     "h": "Words you must know"
+    },
+    {
+     "tbl": [
+      [
+       "Term",
+       "Meaning"
+      ],
+      [
+       "UPI ID / VPA",
+       "Your payment address, e.g. riya@okbank"
+      ],
+      [
+       "UPI PIN",
+       "4 or 6 digit secret code. Needed only to SEND money or check your balance"
+      ],
+      [
+       "Collect request",
+       "A request asking you to pay. Today it comes only from merchants"
+      ],
+      [
+       "QR code",
+       "A picture that holds a UPI ID. You scan it to PAY"
+      ],
+      [
+       "OTP",
+       "One-time password sent by SMS. Never share it with anyone"
+      ]
+     ]
+    },
+    {
+     "h": "Example: the cycle buyer"
+    },
+    {
+     "p": "Riya sells an old cycle online. A \"buyer\" sends a QR code and says: \"Scan this and enter your PIN to receive ₹4,000.\" Riya knows that a PIN is never needed to receive money. She refuses and reports the number. She has saved ₹4,000."
+    },
+    {
+     "h": "Common mistakes"
+    },
+    {
+     "ul": [
+      "Thinking a PIN is needed to **receive** money. It never is.",
+      "Approving a payment request without reading the amount and the word \"Pay\".",
+      "Believing a payment \"success\" screenshot instead of checking your own bank app."
+     ]
+    },
+    {
+     "flip": [
+      [
+       "Do you need a PIN to receive money?",
+       "No. The PIN only sends money out."
+      ],
+      [
+       "Who runs UPI?",
+       "NPCI. The RBI regulates payment systems."
+      ],
+      [
+       "What does scanning a QR code do?",
+       "It starts a payment **from** you."
+      ],
+      [
+       "How do you confirm you were paid?",
+       "Check your own bank app or SMS, never a screenshot."
+      ]
+     ]
+    },
+    {
+     "tip": "Remember it in four words: **PIN means money out.**"
+    },
+    {
+     "task": "Try this yourself: open your UPI app and look at the screen just before the PIN is asked. Find the receiver's name and the amount. Those are the two things to read every single time."
+    }
+   ],
+   "quiz": [
+    [
+     "When do you need to enter your UPI PIN?",
+     [
+      "To receive money",
+      "To send money",
+      "To open the app",
+      "To share your UPI ID"
+     ],
+     1,
+     "The PIN authorises money leaving your account. Receiving never needs it."
+    ],
+    [
+     "Who runs the UPI system in India?",
+     [
+      "RBI directly",
+      "NPCI",
+      "Each bank separately",
+      "Google"
+     ],
+     1,
+     "NPCI operates UPI; RBI regulates payment systems."
+    ],
+    [
+     "A merchant \"collect request\" means…",
+     [
+      "The shop is sending you money",
+      "The shop is asking you to pay",
+      "Your bank is collecting fees",
+      "Your account is blocked"
+     ],
+     1,
+     "Approving it with your PIN sends money out."
+    ],
+    [
+     "Scanning a QR code is used to…",
+     [
+      "Receive money",
+      "Pay money",
+      "Change your PIN",
+      "Verify KYC"
+     ],
+     1,
+     "QR codes are for paying a merchant or person."
+    ],
+    [
+     "A buyer shows a \"payment successful\" screenshot. What should you do?",
+     [
+      "Trust it",
+      "Check your own bank app or SMS",
+      "Ask for a second screenshot",
+      "Send the item"
+     ],
+     1,
+     "Screenshots are easy to fake."
+    ]
+   ],
+   "practice": [
+    "Open your UPI app and find where your UPI ID is shown. Write it down (do not share your PIN).",
+    "Explain the \"PIN = send only\" rule to one family member and note their reaction.",
+    "Open the AutoPay or mandates screen in your UPI app and cancel any mandate you do not recognise."
+   ]
+  },
+  {
+   "title": "Common UPI and Payment Scams in India",
+   "minutes": 30,
+   "notes": [
+    {
+     "p": "Scammers repeat the same few scripts with new stories. The story changes (buyer, refund, job, police), but the trick stays the same: make you **pay**, **share a code**, or **give control of your phone**."
+    },
+    {
+     "h": "The 8 scams you must know"
+    },
+    {
+     "tbl": [
+      [
+       "Scam",
+       "How it works",
+       "Golden rule"
+      ],
+      [
+       "Fake buyer / QR scam",
+       "\"Scan to receive money\"",
+       "No PIN to receive"
+      ],
+      [
+       "Fake customer care",
+       "Fake helpline number on search results or social media",
+       "Use numbers from the official app or card only"
+      ],
+      [
+       "Screen-sharing / remote app",
+       "Asks you to install a remote-access app, then watches your OTP and PIN",
+       "Never install apps on a caller's request"
+      ],
+      [
+       "KYC / account block SMS",
+       "\"Your account will be blocked, update KYC\" with a link",
+       "Banks do not ask KYC via random links"
+      ],
+      [
+       "Fake refund / cashback",
+       "\"You got a refund, accept the request\"",
+       "Refunds never need your PIN"
+      ],
+      [
+       "SIM swap",
+       "Fraudster gets a new SIM on your number and receives your OTPs",
+       "Sudden \"no network\" = call your operator at once"
+      ],
+      [
+       "Job / task scam",
+       "\"Like videos, earn money\", then asks you to invest",
+       "Real jobs never ask you to pay"
+      ],
+      [
+       "\"Digital arrest\" call",
+       "Fake police / officials on video call demand money",
+       "Real police never arrest or collect money on video calls"
+      ]
+     ]
+    },
+    {
+     "diagram": "How a fake-buyer scam works, in five steps: **1** a buyer calls about your item → **2** agrees to your price without bargaining → **3** sends a QR code \"to pay you\" → **4** you scan it and enter your PIN (the danger step, in red) → **5** money leaves your account."
+    },
+    {
+     "h": "Why clever people still fall for it"
+    },
+    {
+     "p": "These calls are rehearsed. The caller sounds official, knows your name and keeps you busy so that you cannot think or talk to anyone. Feeling embarrassed afterwards is normal, but it is not your fault. Report it."
+    },
+    {
+     "h": "Digital arrest"
+    },
+    {
+     "p": "A caller claims to be from the police, customs or the CBI, and says a parcel or bank account in your name is linked to a crime. You are told to stay on video and \"transfer money for verification\". No Indian law allows arrest over a video call. **Cut the call.**"
+    },
+    {
+     "warn": "These scams are crimes. Learn them to protect people, never to test them on real users. Trying a scam \"for fun\" is still a crime."
+    },
+    {
+     "h": "Common mistakes"
+    },
+    {
+     "ul": [
+      "Calling a \"customer care\" number found in search results.",
+      "Staying on a \"police\" video call because you are scared.",
+      "Investing more money to \"unlock\" earnings in a task scam."
+     ]
+    },
+    {
+     "flip": [
+      [
+       "A caller asks you to install a screen-sharing app. What is it?",
+       "A remote-access scam. The caller can see your OTP and PIN."
+      ],
+      [
+       "Your phone has no network for hours. Why worry?",
+       "It may be a SIM swap. Call your operator and bank."
+      ],
+      [
+       "A job asks you to pay first. Real or fake?",
+       "Fake. Real jobs never ask you to pay."
+      ],
+      [
+       "Can police arrest you on a video call?",
+       "No. Digital arrest is not real."
+      ]
+     ]
+    },
+    {
+     "task": "Try this yourself: pick three scams from the table and explain each one to a family member in a single sentence."
+    }
+   ],
+   "quiz": [
+    [
+     "A caller asks you to install a screen-sharing app to \"fix\" your UPI. This is…",
+     [
+      "Normal support",
+      "A remote-access scam",
+      "A KYC update",
+      "Safe if the caller is polite"
+     ],
+     1,
+     "Remote apps let the fraudster see your OTPs and PIN."
+    ],
+    [
+     "Your phone suddenly shows \"no network\" for hours. What could it be?",
+     [
+      "Normal",
+      "A SIM swap attack",
+      "A UPI update",
+      "Low battery"
+     ],
+     1,
+     "Call your operator and bank at once."
+    ],
+    [
+     "Where should you get a bank helpline number?",
+     [
+      "Google search",
+      "Social media comment",
+      "The official app, website or back of your card",
+      "A WhatsApp forward"
+     ],
+     2,
+     "Fake numbers are planted in search results and posts."
+    ],
+    [
+     "A \"police officer\" on video call says you are under \"digital arrest\". You should…",
+     [
+      "Pay to avoid arrest",
+      "Stay on call",
+      "Disconnect and report on 1930 / cybercrime.gov.in",
+      "Share Aadhaar"
+     ],
+     2,
+     "There is no such thing as arrest over a video call."
+    ],
+    [
+     "A task app pays ₹150, then asks ₹5,000 to \"unlock\" more. This is…",
+     [
+      "A bonus",
+      "An investment scheme",
+      "A job / task scam",
+      "A tax"
+     ],
+     2,
+     "Early small payouts are bait."
+    ]
+   ],
+   "practice": [
+    "Search for \"your bank customer care\" and compare the top result with the number in your bank app.",
+    "Make a one-page poster of the 8 scams for your family WhatsApp group."
+   ]
+  },
+  {
+   "title": "Spot the Red Flags",
+   "minutes": 20,
+   "notes": [
+    {
+     "p": "You usually have a few seconds to decide. **Red flags** help you decide quickly and correctly."
+    },
+    {
+     "h": "Four feelings scammers use"
+    },
+    {
+     "tbl": [
+      [
+       "Feeling",
+       "What the message says",
+       "What to do"
+      ],
+      [
+       "Urgency",
+       "\"Act within 10 minutes\"",
+       "Wait. Real companies give you time"
+      ],
+      [
+       "Fear",
+       "\"Your account is blocked\", \"police case\"",
+       "Call the official number yourself"
+      ],
+      [
+       "Greed",
+       "\"You won\", \"refund ready\"",
+       "Ignore. You never entered a contest"
+      ],
+      [
+       "Authority",
+       "\"I am a bank officer\"",
+       "Ask nothing, share nothing, hang up"
+      ]
+     ]
+    },
+    {
+     "diagram": "Red-flag mind map. Centre: **Red flags**. Around it: urgency, asks for OTP or PIN, too good to be true, fear, unknown link or APK file, pay to receive."
+    },
+    {
+     "tip": "**The 10-second check.** Stop: do not click, pay or share. Check: call the official number yourself. Share: tell one trusted person before you act."
+    },
+    {
+     "h": "Analyse a message"
+    },
+    {
+     "code": "Dear customer, your electricity will be cut tonight 9:30 PM.\nCall officer 98XXXXXX12 immediately.\n\nRed flags : urgency (tonight) + fear (cut) + personal mobile number\nAction    : ignore it, check the bill in the official app, report on Chakshu"
+    },
+    {
+     "h": "Why APK files are dangerous"
+    },
+    {
+     "p": "An **APK** is an Android app file. Scammers send them on WhatsApp as a wedding card, traffic challan or bank app. Once installed, such an app can read your SMS, so it can read your OTPs. Install apps only from the official store."
+    },
+    {
+     "h": "Common mistakes"
+    },
+    {
+     "ul": [
+      "Trusting a message because it shows your name. Data leaks make that easy.",
+      "Opening .apk files sent on WhatsApp.",
+      "Checking a link by clicking on it."
+     ]
+    },
+    {
+     "flip": [
+      [
+       "Strongest red flag?",
+       "Anyone asking for your OTP or PIN."
+      ],
+      [
+       "An SMS link ends in .apk. What now?",
+       "Do not open it. Delete the message."
+      ],
+      [
+       "First step of the 10-second check?",
+       "Stop."
+      ],
+      [
+       "Does knowing your name make a caller genuine?",
+       "No. Personal details are often leaked."
+      ]
+     ]
+    },
+    {
+     "task": "Try this yourself: read your last ten SMS. For each one you did not expect, write down which of the four feelings it uses."
+    }
+   ],
+   "quiz": [
+    [
+     "Which is the strongest red flag?",
+     [
+      "A message in English",
+      "A request for your OTP",
+      "A message on a weekday",
+      "A long message"
+     ],
+     1,
+     "No genuine bank or company asks for OTP."
+    ],
+    [
+     "An SMS link ends in .apk. You should…",
+     [
+      "Install it",
+      "Forward it",
+      "Not open it and delete it",
+      "Open on a laptop"
+     ],
+     2,
+     "APK files can take control of your phone."
+    ],
+    [
+     "A message knows your name. Does that make it genuine?",
+     [
+      "Yes",
+      "No, data leaks make this easy",
+      "Only if it has a logo",
+      "Only on WhatsApp"
+     ],
+     1,
+     "Personal details are often leaked or guessed."
+    ],
+    [
+     "\"Act within 10 minutes or lose your account\" uses which trick?",
+     [
+      "Greed",
+      "Urgency",
+      "Humour",
+      "Authority only"
+     ],
+     1,
+     "Urgency stops careful thinking."
+    ],
+    [
+     "First step of the 10-second check?",
+     [
+      "Share",
+      "Stop",
+      "Pay",
+      "Click"
+     ],
+     1,
+     "Stop before any action."
+    ]
+   ],
+   "practice": [
+    "Collect 3 suspicious SMS from your phone and mark the red flags in each.",
+    "Report one suspicious SMS or call on Chakshu (sancharsaathi.gov.in)."
+   ]
+  },
+  {
+   "title": "The First Hour After a Fraud",
+   "minutes": 25,
+   "notes": [
+    {
+     "p": "Stolen money moves fast between **mule accounts**. Reporting quickly gives the best chance that it can be stopped and held."
+    },
+    {
+     "h": "What to do, in order"
+    },
+    {
+     "ol": [
+      "**0 to 5 minutes:** call **1930**, the national cyber crime helpline. If it is busy, call your bank's official fraud number.",
+      "**5 to 15 minutes:** block the card, UPI and net banking.",
+      "**15 to 60 minutes:** file the complaint on **cybercrime.gov.in** and note the number.",
+      "**Same day:** give your bank a written complaint and save all proof."
+     ]
+    },
+    {
+     "diagram": "Timeline from left to right: **0–5 min** call 1930 or bank → **5–15 min** block card and UPI → **15–60 min** complaint on cybercrime.gov.in → **same day** written complaint to bank, save proof."
+    },
+    {
+     "h": "Who bears the loss?"
+    },
+    {
+     "p": "This table is the RBI rule of 2017 for cases where the fault is neither yours nor the bank's."
+    },
+    {
+     "tbl": [
+      [
+       "You report to the bank within",
+       "Your liability"
+      ],
+      [
+       "3 working days",
+       "Zero"
+      ],
+      [
+       "4 to 7 working days",
+       "Limited: the transaction value or a fixed cap, whichever is lower"
+      ],
+      [
+       "More than 7 working days",
+       "As per the bank's board-approved policy"
+      ]
+     ]
+    },
+    {
+     "p": "If you shared your PIN, OTP or password, you may bear the loss **until** you report it. Report anyway, as fast as you can."
+    },
+    {
+     "warn": "**New rules are coming.** In June 2026 the RBI issued new directions on customer liability, reported to apply to transactions on or after **1 January 2027**. Check rbi.org.in for the rule that applies on the date of your fraud."
+    },
+    {
+     "h": "Evidence to save"
+    },
+    {
+     "ul": [
+      "Bank SMS or app screenshot with the transaction ID (**UTR number**).",
+      "The scammer's number, UPI ID, chat screenshots, links and call log.",
+      "The date and time of each step you took, with complaint numbers."
+     ]
+    },
+    {
+     "h": "Common mistakes"
+    },
+    {
+     "ul": [
+      "Waiting until the next day \"to be sure\".",
+      "Deleting the chat out of embarrassment. It is evidence.",
+      "Paying a \"recovery agent\" who promises to get the money back. That is a second scam."
+     ]
+    },
+    {
+     "flip": [
+      [
+       "Cyber fraud helpline number?",
+       "1930"
+      ],
+      [
+       "Online complaint portal?",
+       "cybercrime.gov.in"
+      ],
+      [
+       "What is a UTR?",
+       "The unique ID of a bank transfer."
+      ],
+      [
+       "Someone offers to recover your money for a fee?",
+       "It is a recovery scam."
+      ]
+     ]
+    },
+    {
+     "task": "Try this yourself: save 1930 and your bank's official fraud number in your phone contacts now."
+    }
+   ],
+   "quiz": [
+    [
+     "What is the National Cyber Crime Helpline number?",
+     [
+      "100",
+      "112",
+      "1930",
+      "1098"
+     ],
+     2,
+     "1930 is for reporting cyber financial fraud."
+    ],
+    [
+     "Within how many working days should you report for zero liability (third-party breach)?",
+     [
+      "1",
+      "3",
+      "10",
+      "30"
+     ],
+     1,
+     "As per the RBI 2017 circular."
+    ],
+    [
+     "Which is NOT evidence?",
+     [
+      "UTR number",
+      "Chat screenshot",
+      "Scammer UPI ID",
+      "Your UPI PIN"
+     ],
+     3,
+     "Never write down or share your PIN."
+    ],
+    [
+     "Someone offers to recover your money for a fee. This is…",
+     [
+      "Help",
+      "A recovery scam",
+      "Police procedure",
+      "Insurance"
+     ],
+     1,
+     "Victims are often targeted twice."
+    ],
+    [
+     "Where do you file an online cyber crime complaint?",
+     [
+      "cybercrime.gov.in",
+      "Any social media page",
+      "The scammer's number",
+      "Google Forms"
+     ],
+     0,
+     "It is the national cyber crime reporting portal."
+    ]
+   ],
+   "practice": [
+    "Save 1930 and your bank's official fraud number in your phone contacts now.",
+    "Write a one-page \"If fraud happens\" card for your family with the steps from Figure 4.1."
+   ]
+  },
+  {
+   "title": "Report It and Know the Law",
+   "minutes": 20,
+   "notes": [
+    {
+     "p": "Correct reporting helps police trace the money. Knowing the law helps you describe the crime clearly."
+    },
+    {
+     "h": "Where to report what"
+    },
+    {
+     "tbl": [
+      [
+       "Situation",
+       "Report to"
+      ],
+      [
+       "Money already lost",
+       "1930 or cybercrime.gov.in, then your bank"
+      ],
+      [
+       "Suspicious call, SMS or WhatsApp, no loss yet",
+       "Chakshu on sancharsaathi.gov.in"
+      ],
+      [
+       "Lost or stolen phone",
+       "CEIR on sancharsaathi.gov.in, and a police complaint"
+      ],
+      [
+       "Unauthorised card or account transaction",
+       "Your bank's official channel, in writing"
+      ]
+     ]
+    },
+    {
+     "diagram": "Decision tree. Start: **Has money been lost?** Yes → 1930 or cybercrime.gov.in → bank in writing. No → **Is the phone lost?** Yes → CEIR and police. No → Chakshu."
+    },
+    {
+     "h": "Laws used in UPI fraud cases"
+    },
+    {
+     "tbl": [
+      [
+       "Law",
+       "Section",
+       "Covers"
+      ],
+      [
+       "IT Act, 2000",
+       "66C",
+       "Identity theft: misuse of passwords, OTP or other unique identification"
+      ],
+      [
+       "IT Act, 2000",
+       "66D",
+       "Cheating by personation using a computer resource"
+      ],
+      [
+       "BNS, 2023",
+       "318",
+       "Cheating (replaced the IPC cheating sections, including 420)"
+      ],
+      [
+       "BNS, 2023",
+       "319",
+       "Cheating by personation (replaced IPC 416 and 419)"
+      ]
+     ]
+    },
+    {
+     "warn": "These notes explain the law for awareness only. For a real case, follow the police and a qualified lawyer."
+    },
+    {
+     "h": "How to write a good complaint"
+    },
+    {
+     "ul": [
+      "**What happened**, in the order it happened.",
+      "**When**: date and time of each step.",
+      "**How much** and the UTR number.",
+      "**Who**: the phone number and UPI ID used by the fraudster.",
+      "**What you did** after it: calls made and complaint numbers."
+     ]
+    },
+    {
+     "tip": "Write facts, not guesses. \"A caller said he was from my bank\" is a fact. \"A bank employee cheated me\" is a guess."
+    },
+    {
+     "flip": [
+      [
+       "Suspicious SMS, no money lost. Report where?",
+       "Chakshu on Sanchar Saathi."
+      ],
+      [
+       "Which section covers identity theft?",
+       "IT Act 66C."
+      ],
+      [
+       "Which BNS section covers cheating?",
+       "Section 318."
+      ],
+      [
+       "How do you block a stolen phone?",
+       "CEIR on Sanchar Saathi."
+      ]
+     ]
+    },
+    {
+     "task": "Try this yourself: open cybercrime.gov.in and find where a financial fraud complaint starts. Read the steps only. Never submit a fake complaint."
+    }
+   ],
+   "quiz": [
+    [
+     "Where do you report a suspicious fraud SMS when no money is lost?",
+     [
+      "Chakshu on Sanchar Saathi",
+      "1098",
+      "Your friend",
+      "Nowhere"
+     ],
+     0,
+     "Chakshu helps DoT act on misused numbers."
+    ],
+    [
+     "Which IT Act section covers cheating by personation using a computer?",
+     [
+      "43",
+      "66C",
+      "66D",
+      "67"
+     ],
+     2,
+     "66D covers personation using a computer resource."
+    ],
+    [
+     "BNS section 318 deals with…",
+     [
+      "Murder",
+      "Cheating",
+      "Theft",
+      "Defamation"
+     ],
+     1,
+     "It replaced the IPC cheating sections including 420."
+    ],
+    [
+     "A lost phone should be blocked using…",
+     [
+      "CEIR on Sanchar Saathi",
+      "A WhatsApp group",
+      "The scammer",
+      "A new SIM only"
+     ],
+     0,
+     "CEIR blocks a stolen handset."
+    ],
+    [
+     "IT Act 66C is about…",
+     [
+      "Identity theft",
+      "Child safety",
+      "Data centres",
+      "Copyright"
+     ],
+     0,
+     "Misuse of passwords, OTP or identity features."
+    ]
+   ],
+   "practice": [
+    "Open cybercrime.gov.in and note the steps to file a financial fraud complaint (do not submit a fake one).",
+    "Open sancharsaathi.gov.in and find the Chakshu and CEIR options."
+   ]
+  }
+ ],
+ "lab": {
+  "type": "simulator",
+  "name": "Fraud Response Desk",
+  "story": "You are a volunteer at the rootjavs Fraud Response Desk. Three people message you today. Decide what kind of scam each one is and guide the victim. Everything is made up: no real numbers, accounts or money.",
+  "steps": [
+   {
+    "goal": "**Case A.** Riya gets this: \"I will buy your cycle. Scan my QR and enter your PIN to receive ₹4,000.\" Type one: **qr scam**, **remote-access scam** or **sim swap**.",
+    "hint": "Look at \"scan to receive\".",
+    "check": "qr scam"
+   },
+   {
+    "goal": "Case A: which secret is she told to enter, although receiving never needs it? Type the 3-letter word.",
+    "hint": "It means money out.",
+    "check": "pin"
+   },
+   {
+    "goal": "Case A: write the reply you would send to Riya.",
+    "hint": "Tell her the PIN rule and what to do with the number.",
+    "check": "Your reply says never to enter the PIN to receive money, and to report the number."
+   },
+   {
+    "goal": "**Case B.** Mr. Patel searched for his bank's number. The man who answered made him install a screen-sharing app. ₹12,000 is gone. Type one: **qr scam**, **remote-access scam** or **sim swap**.",
+    "hint": "Think about who controls the phone.",
+    "check": "remote-access scam"
+   },
+   {
+    "goal": "Case B: which number does Mr. Patel call first? Type the number.",
+    "hint": "The national cyber fraud helpline.",
+    "check": "1930"
+   },
+   {
+    "goal": "Case B: which website takes his online complaint? Type the address.",
+    "hint": "It ends in .gov.in and starts with cybercrime.",
+    "check": "cybercrime.gov.in"
+   },
+   {
+    "goal": "Case B: list three pieces of evidence he must save.",
+    "hint": "Transaction ID, chats, call log.",
+    "check": "Your list has three items, such as the UTR number, scammer's number, UPI ID, screenshots or call log. It must not include the PIN."
+   },
+   {
+    "goal": "**Case C.** Asha's phone shows \"no network\" since morning. Now ₹30,000 has left her account. Type one: **qr scam**, **remote-access scam** or **sim swap**.",
+    "hint": "What else uses her phone number?",
+    "check": "sim swap"
+   },
+   {
+    "goal": "Case C: name the two organisations Asha must call first, and say why.",
+    "hint": "One gives the SIM, one holds the money.",
+    "check": "Your answer names the mobile operator (block the SIM) and the bank or 1930 (block the money)."
+   },
+   {
+    "goal": "Case B: the fraudster pretended to be a bank officer. Which IT Act section covers personation using a computer? Type it.",
+    "hint": "66C or 66D?",
+    "check": "66d"
+   },
+   {
+    "goal": "Case A: which BNS section covers cheating? Type the number.",
+    "hint": "It replaced IPC 420.",
+    "check": "318"
+   },
+   {
+    "goal": "Write one safety tip for each of the three victims.",
+    "hint": "Stop, Check, Share.",
+    "check": "Your answer has three tips: one on the PIN, one on installing apps, one on loss of network."
+   }
+  ]
+ },
+ "finalExam": [
+  [
+   "When is the UPI PIN needed?",
+   [
+    "To receive money",
+    "To send money",
+    "To get a refund",
+    "To share your UPI ID"
+   ],
+   1,
+   "The PIN authorises money leaving your account."
+  ],
+  [
+   "Who operates UPI?",
+   [
+    "Each bank separately",
+    "Google",
+    "TRAI",
+    "NPCI"
+   ],
+   3,
+   "NPCI runs UPI. The RBI regulates payment systems."
+  ],
+  [
+   "What happens when you approve a merchant collect request?",
+   [
+    "Your PIN is reset",
+    "Money goes out of your account",
+    "Money comes into your account",
+    "Your KYC is updated"
+   ],
+   1,
+   "A collect request asks you to pay."
+  ],
+  [
+   "Scanning a payment QR code and entering your PIN will…",
+   [
+    "Receive money",
+    "Cancel a payment",
+    "Check the sender",
+    "Pay someone"
+   ],
+   3,
+   "A PIN after a QR scan always sends money."
+  ],
+  [
+   "What is the national cyber fraud helpline?",
+   [
+    "108",
+    "1930",
+    "139",
+    "1098"
+   ],
+   1,
+   "1930 is for reporting cyber financial fraud."
+  ],
+  [
+   "Which is the national cyber crime complaint portal?",
+   [
+    "npci.org.in",
+    "cybercrime.gov.in",
+    "uidai.gov.in",
+    "sancharsaathi.gov.in"
+   ],
+   1,
+   "Complaints are filed on cybercrime.gov.in."
+  ],
+  [
+   "Where do you report a fraud SMS when no money is lost?",
+   [
+    "CEIR",
+    "NPCI",
+    "1098",
+    "Chakshu on Sanchar Saathi"
+   ],
+   3,
+   "Chakshu collects reports of suspected fraud calls and messages."
+  ],
+  [
+   "What blocks a stolen phone?",
+   [
+    "DigiLocker",
+    "CEIR",
+    "Chakshu",
+    "BHIM"
+   ],
+   1,
+   "CEIR blocks lost or stolen handsets."
+  ],
+  [
+   "Under the RBI 2017 rule, a third-party breach gives zero liability if you report within…",
+   [
+    "7 working days",
+    "10 working days",
+    "3 working days",
+    "30 days"
+   ],
+   2,
+   "Reporting in 3 working days gives zero liability."
+  ],
+  [
+   "Under the RBI 2017 rule, the bank should give a shadow reversal within…",
+   [
+    "45 days of the fraud",
+    "24 hours of the fraud",
+    "10 working days of your report",
+    "90 days of your report"
+   ],
+   2,
+   "The credit is due within 10 working days of notification."
+  ],
+  [
+   "Which IT Act section covers identity theft?",
+   [
+    "66C",
+    "67",
+    "43A",
+    "69"
+   ],
+   0,
+   "66C covers misuse of passwords and unique identification."
+  ],
+  [
+   "Which IT Act section covers cheating by personation using a computer?",
+   [
+    "66F",
+    "66C",
+    "66D",
+    "72"
+   ],
+   2,
+   "66D covers personation using a computer resource."
+  ],
+  [
+   "Which BNS section covers cheating?",
+   [
+    "351",
+    "318",
+    "111",
+    "303"
+   ],
+   1,
+   "Section 318 replaced the IPC cheating sections."
+  ],
+  [
+   "Which BNS section covers cheating by personation?",
+   [
+    "318",
+    "336",
+    "356",
+    "319"
+   ],
+   3,
+   "Section 319 replaced IPC 416 and 419."
+  ],
+  [
+   "Your phone suddenly has no network for hours. What may it be?",
+   [
+    "A UPI update",
+    "A task scam",
+    "A QR scam",
+    "A SIM swap"
+   ],
+   3,
+   "The fraudster may hold a new SIM on your number."
+  ],
+  [
+   "An agent asks a fee to recover lost money. What is it?",
+   [
+    "A second scam",
+    "A police procedure",
+    "A bank service",
+    "Insurance"
+   ],
+   0,
+   "Victims are often targeted twice."
+  ],
+  [
+   "A caller asks you to install a screen-sharing app. What is it?",
+   [
+    "A security update",
+    "Normal support",
+    "A KYC step",
+    "A remote-access scam"
+   ],
+   3,
+   "The caller can then see your OTP and PIN."
+  ],
+  [
+   "A video caller says you are under digital arrest. What should you do?",
+   [
+    "Pay a small amount",
+    "Share your Aadhaar",
+    "Cut the call and report it",
+    "Stay on the call"
+   ],
+   2,
+   "No arrest happens over a video call."
+  ],
+  [
+   "Where should you find a bank's helpline number?",
+   [
+    "The official app or the back of your card",
+    "A social media comment",
+    "A WhatsApp forward",
+    "The first search result"
+   ],
+   0,
+   "Fake numbers are planted in search results."
+  ],
+  [
+   "Which ID helps police trace a transfer?",
+   [
+    "Your UPI PIN",
+    "Your SIM number",
+    "The UTR number",
+    "The app version"
+   ],
+   2,
+   "The UTR identifies the bank transfer."
+  ],
+  [
+   "What is a mule account?",
+   [
+    "An account used to pass on stolen money",
+    "A children's account",
+    "A joint account",
+    "A closed account"
+   ],
+   0,
+   "Mule accounts hide the money trail."
+  ],
+  [
+   "Fraud by voice call is called…",
+   [
+    "Spamming",
+    "Skimming",
+    "Vishing",
+    "Smishing"
+   ],
+   2,
+   "Vishing is voice phishing."
+  ],
+  [
+   "Since October 2025, who can still send UPI collect requests?",
+   [
+    "Merchants only",
+    "Nobody at all",
+    "Friends only",
+    "Anyone"
+   ],
+   0,
+   "NPCI stopped person-to-person collect requests."
+  ],
+  [
+   "What are the three steps of the 10-second check?",
+   [
+    "Stop, Check, Share",
+    "Click, Pay, Report",
+    "Call, Pay, Wait",
+    "Read, Reply, Delete"
+   ],
+   0,
+   "Stop first, check officially, then tell someone you trust."
+  ],
+  [
+   "What comes first after a fraud?",
+   [
+    "Call 1930",
+    "Wait for a refund",
+    "Post on social media",
+    "Change your phone"
+   ],
+   0,
+   "Speed gives the best chance of holding the money."
+  ]
+ ],
+ "practicalExam": {
+  "scenario": "Mr. Shah, 62, received a call from a \"bank KYC desk\" and installed an app they sent. ₹18,500 left his account 25 minutes ago. He is calling you, shaken. Handle the case from start to end.",
+  "tasks": [
+   {
+    "task": "Name the two scams combined in this case.",
+    "check": "Your answer names a fake KYC call and a remote-access (screen-sharing) scam."
+   },
+   {
+    "task": "Tell Mr. Shah what to do with his phone right now.",
+    "check": "Your answer tells him to disconnect the internet or call and to uninstall the app."
+   },
+   {
+    "task": "Which number should he call first? Type the number.",
+    "check": "1930"
+   },
+   {
+    "task": "Say what he must block, and how.",
+    "check": "Your answer covers UPI, card and net banking, using the bank's official app or number from a different phone."
+   },
+   {
+    "task": "Which website takes his complaint? Type the address.",
+    "check": "cybercrime.gov.in"
+   },
+   {
+    "task": "List four pieces of evidence he should save.",
+    "check": "Your list has four items, such as the UTR number, caller's number, app name, bank SMS, screenshots or call log. It must not include the PIN or OTP."
+   },
+   {
+    "task": "Write his complaint to the bank in 4 to 6 lines.",
+    "check": "Your letter includes the date and time, ₹18,500, the UTR number, what happened and a request to hold the money."
+   },
+   {
+    "task": "Explain calmly who may bear the loss.",
+    "check": "Your answer mentions reporting quickly, the 3 working day rule, and that sharing a PIN or OTP may make him liable until he reports."
+   }
+  ]
+ },
+ "cheatsheet": {
+  "title": "UPI Safety Cheat Sheet",
+  "sections": [
+   [
+    "Always do",
+    [
+     [
+      "PIN",
+      "Enter only to pay, in your own app"
+     ],
+     [
+      "OTP",
+      "Use only for your own login or payment"
+     ],
+     [
+      "Helpline",
+      "Take it from the official app or card"
+     ],
+     [
+      "Apps",
+      "Install from the official store"
+     ],
+     [
+      "Suspicious call or SMS",
+      "Report on Chakshu"
+     ]
+    ]
+   ],
+   [
+    "Never do",
+    [
+     [
+      "PIN",
+      "Enter it to \"receive\" money"
+     ],
+     [
+      "OTP",
+      "Share it, even with \"bank staff\""
+     ],
+     [
+      "Helpline",
+      "Use numbers from search results"
+     ],
+     [
+      "Apps",
+      "Install one a caller asks for"
+     ],
+     [
+      "After a fraud",
+      "Wait, or pay a \"recovery agent\""
+     ]
+    ]
+   ],
+   [
+    "First hour",
+    [
+     [
+      "0–5 min",
+      "Call 1930"
+     ],
+     [
+      "5–15 min",
+      "Block card and UPI"
+     ],
+     [
+      "15–60 min",
+      "cybercrime.gov.in"
+     ],
+     [
+      "Same day",
+      "Written complaint to bank"
+     ]
+    ]
+   ]
+  ]
+ },
+ "glossary": [
+  [
+   "NPCI",
+   "National Payments Corporation of India, runs UPI"
+  ],
+  [
+   "VPA",
+   "Virtual Payment Address, your UPI ID"
+  ],
+  [
+   "UTR",
+   "Unique Transaction Reference, the ID of a bank transfer"
+  ],
+  [
+   "Collect request",
+   "A request asking you to pay. Since October 2025 only merchants can send it on UPI"
+  ],
+  [
+   "Mule account",
+   "A bank account used to receive and pass on stolen money"
+  ],
+  [
+   "SIM swap",
+   "Getting a duplicate SIM of a victim's number by fraud"
+  ],
+  [
+   "Vishing",
+   "Fraud by voice call"
+  ],
+  [
+   "Smishing",
+   "Fraud by SMS"
+  ],
+  [
+   "Phishing",
+   "Fraud by fake email or website"
+  ],
+  [
+   "Remote-access app",
+   "App that lets another person see or control your phone"
+  ],
+  [
+   "Chakshu",
+   "DoT facility to report suspected fraud calls, SMS and WhatsApp"
+  ],
+  [
+   "CEIR",
+   "System to block lost or stolen mobile handsets"
+  ]
+ ],
+ "interview": [
+  [
+   "Explain the fake-buyer QR scam.",
+   "The fraudster poses as a buyer, sends a QR code \"to pay you\" and gets you to enter your PIN, which sends your money out."
+  ],
+  [
+   "Why is the PIN never needed to receive money?",
+   "The PIN authorises a debit; incoming credits need no authorisation."
+  ],
+  [
+   "What should a victim do in the first hour?",
+   "Call 1930 / file on cybercrime.gov.in, block the instrument, inform the bank in writing, save evidence."
+  ],
+  [
+   "What is a mule account?",
+   "An account used to receive and quickly move stolen money to hide the trail."
+  ],
+  [
+   "How does SIM swap lead to UPI fraud?",
+   "The fraudster receives OTPs on the new SIM and resets or approves payments."
+  ],
+  [
+   "Difference between vishing, smishing and phishing?",
+   "Voice call, SMS, email or website."
+  ],
+  [
+   "Which laws apply to a fake bank-officer call that steals money?",
+   "IT Act 66C/66D and BNS 318/319."
+  ],
+  [
+   "What is RBI's zero-liability window under the 2017 rule?",
+   "Reporting within 3 working days when the fault lies elsewhere in the system."
+  ],
+  [
+   "How would you run an awareness session for senior citizens?",
+   "Simple rules (PIN, OTP, official numbers), real stories, a printed first-hour card, practice."
+  ],
+  [
+   "What evidence helps police trace money?",
+   "UTR, UPI IDs, phone numbers, timestamps, screenshots, complaint numbers."
+  ]
+ ],
+ "xp": {
+  "lesson": 60,
+  "lab": 100,
+  "finalExam": 100,
+  "practicalExam": 100
+ }
+}
